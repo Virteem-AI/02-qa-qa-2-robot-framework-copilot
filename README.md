@@ -1,10 +1,23 @@
-# QA-2 - Acceptance Testing with Robot Framework & Copilot
+# Starter repo - QA-2
 
-This exercise creates Robot Framework acceptance tests for the TaskFlow web application.
+TaskFlow mini-application to test with Robot Framework Browser Library.
 
-Files:
+## Setup
 
-- `INSTALLATION.md`: prerequisites and setup.
-- `GUIDE.md`: step-by-step exercise instructions.
-- `SCRIPT_VIDEO.md`: French script for the illustration video.
-- `repo/`: starter repository.
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+rfbrowser init
+python app.py
+```
+
+In a second terminal:
+
+```bash
+robot --outputdir results tests/robot/taskflow.robot
+```
+
+## To Create During the Exercise
+
+- `tests/robot/taskflow.robot`
